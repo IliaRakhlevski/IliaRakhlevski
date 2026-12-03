@@ -67,7 +67,7 @@ Key features:
 - Rules library with no I/O: board, fleet placement, shooting and game session are independent of the UI
 - Pluggable placement and targeting strategies (Strategy), game events for any front end (Observer), dependency injection via `std::unique_ptr`
 - Modern C++17: `std::optional`, `std::variant`, RAII, value types, `[[nodiscard]]`
-- Computer targeting strategies compared over 20,000 simulated games
+- Computer targeting strategies compared over 20,000 simulated games, with the measurement program in the repository
 - Six test programs; CI on GCC, Clang, GCC with sanitizers and MSVC, warnings as errors
 
 ### Linux Systems & Concurrency
