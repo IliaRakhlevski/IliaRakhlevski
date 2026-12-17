@@ -62,7 +62,7 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 
 #### 🚢 [Sea Battle](https://github.com/IliaRakhlevski/Sea-Battle)
 
-<a href="https://github.com/IliaRakhlevski/Sea-Battle"><img src="images/featured/sea-battle.jpg" alt="" width="110" align="left" hspace="10"></a>
+<a href="https://github.com/IliaRakhlevski/Sea-Battle"><img src="images/featured/sea-battle.png" alt="" width="110" align="left" hspace="10"></a>
 
 Battleship in C++17 with the classic 10-ship rules (ships may not touch, a hit earns another shot), designed as a reusable game-rules library with a separate console front end.
 
@@ -82,7 +82,7 @@ Key features:
 
 #### 🖥️ [PEMIC Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator)
 
-<a href="https://github.com/IliaRakhlevski/PEMIC-Simulator"><img src="images/featured/pemic-simulator.jpg" alt="" width="110" align="left" hspace="10"></a>
+<a href="https://github.com/IliaRakhlevski/PEMIC-Simulator"><img src="images/featured/pemic-simulator.png" alt="" width="110" align="left" hspace="10"></a>
 
 B.Sc. final project (2009): a Windows Forms application in C# that simulates a teaching model of a von Neumann computer and shows how every instruction is fetched, decoded and executed. Reviewed and fixed in 2026.
 
@@ -103,7 +103,7 @@ Key features:
 
 #### 🚗 [Parking System](https://github.com/IliaRakhlevski/Parking-System)
 
-<a href="https://github.com/IliaRakhlevski/Parking-System"><img src="images/featured/parking-system.jpg" alt="" width="110" align="left" hspace="10"></a>
+<a href="https://github.com/IliaRakhlevski/Parking-System"><img src="images/featured/parking-system.png" alt="" width="110" align="left" hspace="10"></a>
 
 Distributed parking management system in C and C++11 integrating STM32 firmware, a BeagleBone Green client on Embedded Linux, and multi-process server applications on Linux.
 
@@ -122,7 +122,7 @@ Key features:
 
 #### 🚨 [City Emergency Dispatch](https://github.com/IliaRakhlevski/City-Emergency-Dispatch)
 
-<a href="https://github.com/IliaRakhlevski/City-Emergency-Dispatch"><img src="images/featured/city-emergency-dispatch.jpg" alt="" width="110" align="left" hspace="10"></a>
+<a href="https://github.com/IliaRakhlevski/City-Emergency-Dispatch"><img src="images/featured/city-emergency-dispatch.png" alt="" width="110" align="left" hspace="10"></a>
 
 Emergency dispatch simulation in C on FreeRTOS (POSIX port on Linux): a server generates city events and a client dispatches them through priority-based event queues to vehicle tasks.
 
@@ -143,7 +143,7 @@ Key features:
 
 #### 🔧 [STM32 Peripheral Tester](https://github.com/IliaRakhlevski/STM32-Peripheral-Tester)
 
-<a href="https://github.com/IliaRakhlevski/STM32-Peripheral-Tester"><img src="images/featured/stm32-peripheral-tester.jpg" alt="" width="110" align="left" hspace="10"></a>
+<a href="https://github.com/IliaRakhlevski/STM32-Peripheral-Tester"><img src="images/featured/stm32-peripheral-tester.png" alt="" width="110" align="left" hspace="10"></a>
 
 Automated hardware validation system written in C for STM32F756ZG peripherals, using FreeRTOS and a Linux UDP test host.
 
@@ -162,7 +162,7 @@ Key features:
 
 #### 🛣️ [STM32 Road Impact Detector](https://github.com/IliaRakhlevski/STM32-Road-Impact-Detector)
 
-<a href="https://github.com/IliaRakhlevski/STM32-Road-Impact-Detector"><img src="images/featured/stm32-road-impact-detector.jpg" alt="" width="110" align="left" hspace="10"></a>
+<a href="https://github.com/IliaRakhlevski/STM32-Road-Impact-Detector"><img src="images/featured/stm32-road-impact-detector.png" alt="" width="110" align="left" hspace="10"></a>
 
 Real-time road impact candidate detection and GNSS localization system written in C, built on STM32F756ZG and FreeRTOS.
 
@@ -183,7 +183,7 @@ Key features:
 
 #### 🔊 [Tool Sound Classification](https://github.com/IliaRakhlevski/Classification-of-tools-sounds-using-machine-learning-methods)
 
-<a href="https://github.com/IliaRakhlevski/Classification-of-tools-sounds-using-machine-learning-methods"><img src="images/featured/tool-sound-classification.jpg" alt="" width="110" align="left" hspace="10"></a>
+<a href="https://github.com/IliaRakhlevski/Classification-of-tools-sounds-using-machine-learning-methods"><img src="images/featured/tool-sound-classification.png" alt="" width="110" align="left" hspace="10"></a>
 
 Classification of tool sounds (hammer, jackhammer, drill) in Python, designed for real-time classification on a standard PC (CPU only): time-domain signal processing with a 2D CNN in Keras/TensorFlow.
 
@@ -200,7 +200,7 @@ Key features:
 
 #### 📹 [Detection of Violence Against Children in Videos](https://github.com/IliaRakhlevski/Detection-of-violence-against-children-in-videos)
 
-<a href="https://github.com/IliaRakhlevski/Detection-of-violence-against-children-in-videos"><img src="images/featured/violence-detection.jpg" alt="" width="110" align="left" hspace="10"></a>
+<a href="https://github.com/IliaRakhlevski/Detection-of-violence-against-children-in-videos"><img src="images/featured/violence-detection.png" alt="" width="110" align="left" hspace="10"></a>
 
 M.Sc. final project: detection of physical violence by adults against children in surveillance videos with a CNN + LSTM model in Python and Keras/TensorFlow, trained on a self-recorded staged dataset.
 
