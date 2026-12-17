@@ -17,6 +17,9 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 - [Custom Memory Manager in C](https://github.com/IliaRakhlevski/Custom-Memory-Manager-in-C) — **C11** · fixed-pool allocator without malloc, detects double free, invalid pointers and corrupted block headers
 - [LRU Cache in C](https://github.com/IliaRakhlevski/LRU-Cache-in-C) — **C11** · hash table + doubly linked list with O(1) get/put, consistent on allocation failure, 50,000 random operations checked against a reference model
 
+**Desktop Applications**
+- [PEMIC Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) ⭐ — **C#** · B.Sc. final project (2009, reviewed and fixed in 2026): WinForms simulator of a teaching von Neumann computer, own assembler and compiler, bit-level ALU, micro-operations visualized on a worker thread
+
 **Embedded, Real-Time & Linux**
 - [STM32 Road Impact Detector](https://github.com/IliaRakhlevski/STM32-Road-Impact-Detector) ⭐ — **C** · FreeRTOS on STM32, IMU + GNSS: road impacts with coordinates and GNSS time (PPS sync)
 - [STM32 Peripheral Tester](https://github.com/IliaRakhlevski/STM32-Peripheral-Tester) ⭐ — **C** · FreeRTOS firmware testing UART, SPI, I²C, timer and ADC (via DAC loopback) with a Linux UDP host
@@ -74,6 +77,27 @@ Key features:
 - Modern C++17: `std::optional`, `std::variant`, RAII, value types, `[[nodiscard]]`
 - Computer targeting strategies compared over 20,000 simulated games, with the measurement program in the repository
 - Six test programs; CI on GCC, Clang, GCC with sanitizers and MSVC, warnings as errors
+
+### Desktop Applications
+
+#### 🖥️ [PEMIC Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator)
+
+<a href="https://github.com/IliaRakhlevski/PEMIC-Simulator"><img src="images/featured/pemic-simulator.jpg" alt="" width="110" align="left" hspace="10"></a>
+
+B.Sc. final project (2009): a Windows Forms application in C# that simulates a teaching model of a von Neumann computer and shows how every instruction is fetched, decoded and executed. Reviewed and fixed in 2026.
+
+<br clear="left">
+
+<a href="https://github.com/IliaRakhlevski/PEMIC-Simulator"><img src="https://raw.githubusercontent.com/IliaRakhlevski/PEMIC-Simulator/main/docs/images/main-window.png" alt="PEMIC Simulator main window" width="800"></a>
+
+Key features:
+
+- The whole machine in one window: CPU registers and flags, ALU, buses, I/O ports, interrupt register and 32K of 24-bit memory
+- Own assembler editor and compiler for the 20-instruction set, with direct and indexed addressing
+- Step-by-step execution of micro-operations, each one highlighted and explained in a log; adjustable speed, pause and resume
+- Interrupt cycle with a vector table; interrupts and input port values set from the Events dialog
+- Bit-level ALU with zero, overflow, carry and sign flags; execution on a worker thread, UI updates marshalled with `Control.Invoke`
+- Built-in HTML Help with context help on right-click; ready-to-run build in GitHub Releases
 
 ### Linux Systems & Concurrency
 
