@@ -88,7 +88,7 @@ B.Sc. final project (2009): a Windows Forms application in C# that simulates a t
 
 <br clear="left">
 
-<a href="https://github.com/IliaRakhlevski/PEMIC-Simulator"><img src="https://raw.githubusercontent.com/IliaRakhlevski/PEMIC-Simulator/main/docs/images/main-window.png" alt="PEMIC Simulator main window" width="800"></a>
+<a href="https://github.com/IliaRakhlevski/PEMIC-Simulator"><img src="https://raw.githubusercontent.com/IliaRakhlevski/PEMIC-Simulator/main/docs/images/overview.png" alt="PEMIC Simulator overview" width="800"></a>
 
 Key features:
 
