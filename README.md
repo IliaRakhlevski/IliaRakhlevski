@@ -18,7 +18,7 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 - [LRU Cache in C](https://github.com/IliaRakhlevski/LRU-Cache-in-C) — **C11** · hash table + doubly linked list with O(1) get/put, consistent on allocation failure, 50,000 random operations checked against a reference model
 
 **Desktop Applications**
-- [PEMIC Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) ⭐ — **C#** · B.Sc. final project (2009, reviewed and fixed in 2026): WinForms simulator of a teaching von Neumann computer, own assembler and compiler, bit-level ALU, micro-operations visualized on a worker thread
+- [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) ⭐ — **C#** · B.Sc. final project (2009, reviewed and fixed in 2026): WinForms simulator of a teaching von Neumann computer, own assembler and compiler, bit-level ALU, micro-operations visualized on a worker thread
 
 **Embedded, Real-Time & Linux**
 - [STM32 Road Impact Detector](https://github.com/IliaRakhlevski/STM32-Road-Impact-Detector) ⭐ — **C** · FreeRTOS on STM32, IMU + GNSS: road impacts with coordinates and GNSS time (PPS sync)
@@ -80,15 +80,15 @@ Key features:
 
 ### Desktop Applications
 
-#### 🖥️ [PEMIC Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator)
+#### 🖥️ [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator)
 
 <a href="https://github.com/IliaRakhlevski/PEMIC-Simulator"><img src="images/featured/pemic-simulator.png" alt="" width="110" align="left" hspace="10"></a>
 
-B.Sc. final project (2009): a Windows Forms application in C# that simulates a teaching model of a von Neumann computer and shows how every instruction is fetched, decoded and executed. Reviewed and fixed in 2026.
+B.Sc. final project (2009): a Windows Forms application in C# that simulates PEMIC (Pedagogical Model of Instruction Computer), a teaching model of a von Neumann computer, and shows how every instruction is fetched, decoded and executed. Reviewed and fixed in 2026.
 
 <br clear="left">
 
-<a href="https://github.com/IliaRakhlevski/PEMIC-Simulator"><img src="https://raw.githubusercontent.com/IliaRakhlevski/PEMIC-Simulator/main/docs/images/overview.png" alt="PEMIC Simulator overview" width="800"></a>
+<a href="https://github.com/IliaRakhlevski/PEMIC-Simulator"><img src="https://raw.githubusercontent.com/IliaRakhlevski/PEMIC-Simulator/main/docs/images/overview.png" alt="PEMIC Computer Simulator overview" width="800"></a>
 
 ▶ **[Watch the demo video](https://github.com/IliaRakhlevski/PEMIC-Simulator/blob/main/docs/media/PEMIC-Simulator-demo.mp4)**
 
