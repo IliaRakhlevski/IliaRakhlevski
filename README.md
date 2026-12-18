@@ -43,9 +43,9 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 
 | Area | Technologies |
 |---|---|
-| **Languages** | Modern C++ (C++17), C, Python |
+| **Languages** | Modern C++ (C++17), C, Python, C# (.NET, Windows Forms) |
 | **Software&nbsp;Design** | OOD; design patterns: State, Strategy, Observer, Composite, Factory Method, Command; dependency injection |
-| **Concurrency&nbsp;&amp;&nbsp;IPC** | POSIX threads, processes, mutexes, semaphores, condition variables, shared memory, pipes, signals |
+| **Concurrency&nbsp;&amp;&nbsp;IPC** | POSIX threads, processes, mutexes, semaphores, condition variables, shared memory, pipes, signals; .NET worker threads with UI-thread marshalling (Invoke) |
 | **Linux&nbsp;Systems** | POSIX APIs, multi-process applications, systemd |
 | **Networking&nbsp;&amp;&nbsp;Storage** | TCP/IP, UDP, BSD sockets, SQLite |
 | **Embedded&nbsp;&amp;&nbsp;Real‑Time** | ARM Cortex-M (STM32), FreeRTOS, Embedded Linux, bare-metal, HAL/CMSIS, LwIP; interrupts and DMA; UART, SPI, I²C, ADC, DAC, GPIO, PWM |
@@ -89,6 +89,8 @@ B.Sc. final project (2009): a Windows Forms application in C# that simulates a t
 <br clear="left">
 
 <a href="https://github.com/IliaRakhlevski/PEMIC-Simulator"><img src="https://raw.githubusercontent.com/IliaRakhlevski/PEMIC-Simulator/main/docs/images/overview.png" alt="PEMIC Simulator overview" width="800"></a>
+
+▶ **[Watch the demo video](https://github.com/IliaRakhlevski/PEMIC-Simulator/blob/main/docs/media/PEMIC-Simulator-demo.mp4)**
 
 Key features:
 
@@ -169,6 +171,8 @@ Real-time road impact candidate detection and GNSS localization system written i
 <br clear="left">
 
 <a href="https://github.com/IliaRakhlevski/STM32-Road-Impact-Detector"><img src="https://raw.githubusercontent.com/IliaRakhlevski/STM32-Road-Impact-Detector/main/Docs/Images/overview.png" alt="STM32 Road Impact Detector overview" width="800"></a>
+
+▶ **[Watch the outdoor field-test video](https://github.com/IliaRakhlevski/STM32-Road-Impact-Detector/blob/main/Docs/Images/road-impact-detector-field-test.mp4)**
 
 Key features:
 
