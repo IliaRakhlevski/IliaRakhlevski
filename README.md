@@ -18,7 +18,7 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 - [LRU Cache in C](https://github.com/IliaRakhlevski/LRU-Cache-in-C) — **C11** · hash table + doubly linked list with O(1) get/put, consistent on allocation failure, 50,000 random operations checked against a reference model
 
 **Desktop Applications**
-- [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) ⭐ — **C#** · B.Sc. final project (2009, reviewed and fixed in 2026): WinForms simulator of a teaching von Neumann computer, own assembler and compiler, bit-level ALU, micro-operations visualized on a worker thread
+- [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) ⭐ — **C#** · B.Sc. final project (2009, revised 2026): WinForms simulator of a teaching von Neumann computer: own assembler and compiler, bit-level ALU, interrupts; worker-thread execution, every micro-operation shown live
 
 **Embedded, Real-Time & Linux**
 - [STM32 Road Impact Detector](https://github.com/IliaRakhlevski/STM32-Road-Impact-Detector) ⭐ — **C** · FreeRTOS on STM32, IMU + GNSS: road impacts with coordinates and GNSS time (PPS sync)
