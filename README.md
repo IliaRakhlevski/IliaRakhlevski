@@ -17,10 +17,11 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 - [Custom Memory Manager in C](https://github.com/IliaRakhlevski/Custom-Memory-Manager-in-C) — **C11** · fixed-pool allocator without malloc, detects double free, invalid pointers and corrupted block headers
 - [LRU Cache in C](https://github.com/IliaRakhlevski/LRU-Cache-in-C) — **C11** · hash table + doubly linked list with O(1) get/put, consistent on allocation failure, 50,000 random operations checked against a reference model
 
-**Desktop Applications**
+**Desktop Applications & Simulation**
 - [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) ⭐ — **C#** · B.Sc. final project (2009, revised 2026): WinForms simulator of a teaching von Neumann computer: own assembler and compiler, bit-level ALU, interrupts; worker-thread execution, every micro-operation shown live
 - [Tactical AI Simulation](https://github.com/IliaRakhlevski/TacticalAISimulation) — **C++17** · AI course project (2009, rewritten 2026): Win32/GDI simulation of two AI teams with A\* path finding, line of sight and team tactics; worker-thread simulation, double-buffered drawing
 - [Tank Battle](https://github.com/IliaRakhlevski/TankBattle) — **C++17** · my DirectDraw game (2002–2003, rewritten 2026): Direct2D drawing of the original sprites, XAudio2 with generated sounds, fixed-step game loop; ten levels, enemy tanks on patrol routes, cannons; game rules covered by tests
+- [Autonomous Road Merging Simulation](https://github.com/IliaRakhlevski/Simulation-of-Autonomous-Road-Merging) — **Python** · Pygame, FSM vehicle control, crashes cut from 45% to 6%
 
 **Embedded, Real-Time & Linux**
 - [STM32 Road Impact Detector](https://github.com/IliaRakhlevski/STM32-Road-Impact-Detector) ⭐ — **C** · FreeRTOS on STM32, IMU + GNSS: road impacts with coordinates and GNSS time (PPS sync)
@@ -36,10 +37,9 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 - [One Piece Characters Classification](https://github.com/IliaRakhlevski/Classification-of-One-Piece-characters-using-ResNet18) — **Python** · fine-tuned ResNet18 in PyTorch, 18 classes, no data leakage between train and test, results confirmed with three random seeds
 - [Digits Recognition](https://github.com/IliaRakhlevski/Digits-Recognition) — **C++** · HOG features and a fully connected neural network (288 → 288 → 10, backpropagation), both written from scratch
 
-**Machine Learning, Audio & Simulation**
+**Machine Learning & Audio**
 - [Tool Sound Classification](https://github.com/IliaRakhlevski/Classification-of-tools-sounds-using-machine-learning-methods) ⭐ — **Python** · audio signal processing (resampling, normalization, peak envelopes) and a 2D CNN that classifies hammer, jackhammer and drill sounds
 - [Speed Dating Experiment](https://github.com/IliaRakhlevski/Speed-Dating-Experiment) — **Python** · exploratory data analysis (EDA), five scikit-learn classifiers, leave-one-wave-out cross-validation
-- [Autonomous Road Merging Simulation](https://github.com/IliaRakhlevski/Simulation-of-Autonomous-Road-Merging) — **Python** · Pygame, FSM vehicle control, crashes cut from 45% to 6%
 
 ## Technical Focus
 
