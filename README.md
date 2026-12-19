@@ -20,6 +20,7 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 **Desktop Applications**
 - [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) ⭐ — **C#** · B.Sc. final project (2009, revised 2026): WinForms simulator of a teaching von Neumann computer: own assembler and compiler, bit-level ALU, interrupts; worker-thread execution, every micro-operation shown live
 - [Tactical AI Simulation](https://github.com/IliaRakhlevski/TacticalAISimulation) — **C++17** · AI course project (2009, rewritten 2026): Win32/GDI simulation of two AI teams with A\* path finding, line of sight and team tactics; worker-thread simulation, double-buffered drawing
+- [Tank Battle](https://github.com/IliaRakhlevski/TankBattle) — **C++17** · my DirectDraw game (2002–2003, rewritten 2026): Direct2D drawing of the original sprites, XAudio2 with generated sounds, fixed-step game loop; ten levels, enemy tanks on patrol routes, cannons; game rules covered by tests
 
 **Embedded, Real-Time & Linux**
 - [STM32 Road Impact Detector](https://github.com/IliaRakhlevski/STM32-Road-Impact-Detector) ⭐ — **C** · FreeRTOS on STM32, IMU + GNSS: road impacts with coordinates and GNSS time (PPS sync)
@@ -47,7 +48,7 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 | **Languages** | Modern C++ (C++17), C, Python, C# (.NET, Windows Forms) |
 | **Software&nbsp;Design** | OOD; design patterns: State, Strategy, Observer, Composite, Factory Method, Command; dependency injection |
 | **Concurrency&nbsp;&amp;&nbsp;IPC** | `std::thread` and `std::mutex`, POSIX threads, processes, mutexes, semaphores, condition variables, shared memory, pipes, signals; .NET worker threads with UI-thread marshalling (Invoke) |
-| **Windows&nbsp;Desktop** | Win32 API, GDI (double buffering, per-monitor DPI), Windows Forms |
+| **Windows&nbsp;Desktop** | Win32 API, GDI (double buffering, per-monitor DPI), Direct2D, DirectWrite, XAudio2, Windows Forms |
 | **Linux&nbsp;Systems** | POSIX APIs, multi-process applications, systemd |
 | **Networking&nbsp;&amp;&nbsp;Storage** | TCP/IP, UDP, BSD sockets, SQLite |
 | **Embedded&nbsp;&amp;&nbsp;Real‑Time** | ARM Cortex-M (STM32), FreeRTOS, Embedded Linux, bare-metal, HAL/CMSIS, LwIP; interrupts and DMA; UART, SPI, I²C, ADC, DAC, GPIO, PWM |
