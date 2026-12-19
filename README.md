@@ -19,6 +19,7 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 
 **Desktop Applications**
 - [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) ⭐ — **C#** · B.Sc. final project (2009, revised 2026): WinForms simulator of a teaching von Neumann computer: own assembler and compiler, bit-level ALU, interrupts; worker-thread execution, every micro-operation shown live
+- [Tactical AI Simulation](https://github.com/IliaRakhlevski/TacticalAISimulation) — **C++17** · AI course project (2009, rewritten 2026): Win32/GDI simulation of two AI teams with A\* path finding, line of sight and team tactics; worker-thread simulation, double-buffered drawing
 
 **Embedded, Real-Time & Linux**
 - [STM32 Road Impact Detector](https://github.com/IliaRakhlevski/STM32-Road-Impact-Detector) ⭐ — **C** · FreeRTOS on STM32, IMU + GNSS: road impacts with coordinates and GNSS time (PPS sync)
@@ -45,7 +46,8 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 |---|---|
 | **Languages** | Modern C++ (C++17), C, Python, C# (.NET, Windows Forms) |
 | **Software&nbsp;Design** | OOD; design patterns: State, Strategy, Observer, Composite, Factory Method, Command; dependency injection |
-| **Concurrency&nbsp;&amp;&nbsp;IPC** | POSIX threads, processes, mutexes, semaphores, condition variables, shared memory, pipes, signals; .NET worker threads with UI-thread marshalling (Invoke) |
+| **Concurrency&nbsp;&amp;&nbsp;IPC** | `std::thread` and `std::mutex`, POSIX threads, processes, mutexes, semaphores, condition variables, shared memory, pipes, signals; .NET worker threads with UI-thread marshalling (Invoke) |
+| **Windows&nbsp;Desktop** | Win32 API, GDI (double buffering, per-monitor DPI), Windows Forms |
 | **Linux&nbsp;Systems** | POSIX APIs, multi-process applications, systemd |
 | **Networking&nbsp;&amp;&nbsp;Storage** | TCP/IP, UDP, BSD sockets, SQLite |
 | **Embedded&nbsp;&amp;&nbsp;Real‑Time** | ARM Cortex-M (STM32), FreeRTOS, Embedded Linux, bare-metal, HAL/CMSIS, LwIP; interrupts and DMA; UART, SPI, I²C, ADC, DAC, GPIO, PWM |
