@@ -18,7 +18,7 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 - [LRU Cache in C](https://github.com/IliaRakhlevski/LRU-Cache-in-C) — **C11** · hash table + doubly linked list with O(1) get/put, consistent on allocation failure, 50,000 random operations checked against a reference model
 
 **Desktop Applications & Simulation**
-- [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) ⭐ — **C#** · B.Sc. final project (2009, revised 2026): WinForms simulator of a teaching von Neumann computer: own assembler and compiler, bit-level ALU, interrupts; worker-thread execution, every micro-operation shown live
+- [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) ⭐ — **C#** · B.Sc. final project (2009, revised 2026): WinForms simulator of PEMIC, a teaching von Neumann computer from Dr. Arie Pikaz's textbook: own assembler, bit-level ALU, interrupts; worker-thread execution, every micro-operation shown live
 - [Tactical AI Simulation](https://github.com/IliaRakhlevski/TacticalAISimulation) — **C++17** · AI course project (2009, rewritten 2026): Win32/GDI simulation of two AI teams with A\* path finding, line of sight and team tactics; worker-thread simulation, double-buffered drawing
 - [Tank Battle](https://github.com/IliaRakhlevski/TankBattle) — **C++17** · my DirectDraw game (2002–2003, rewritten 2026): Direct2D drawing of the original sprites, XAudio2 with generated sounds, fixed-step game loop; ten levels, enemy tanks on patrol routes, cannons; game rules covered by tests
 - [Autonomous Road Merging Simulation](https://github.com/IliaRakhlevski/Simulation-of-Autonomous-Road-Merging) — **Python** · Pygame, FSM vehicle control, crashes cut from 45% to 6%
@@ -87,7 +87,7 @@ Key features:
 
 <a href="https://github.com/IliaRakhlevski/PEMIC-Simulator"><img src="images/featured/pemic-simulator.png" alt="" width="110" align="left" hspace="10"></a>
 
-B.Sc. final project (2009): a Windows Forms application in C# that simulates PEMIC (Pedagogical Model of Instruction Computer), a teaching model of a von Neumann computer, and shows how every instruction is fetched, decoded and executed. Reviewed and fixed in 2026.
+B.Sc. final project (2009): a Windows Forms application in C# that simulates PEMIC (Pedagogical Model of Instruction Computer), a teaching model of a von Neumann computer described in Dr. Arie Pikaz's textbook *Computer Organization and Programming* (The Open University of Israel), and shows how every instruction is fetched, decoded and executed. Reviewed and fixed in 2026.
 
 <br clear="left">
 
@@ -98,7 +98,7 @@ B.Sc. final project (2009): a Windows Forms application in C# that simulates PEM
 Key features:
 
 - The whole machine in one window: CPU registers and flags, ALU, buses, I/O ports, interrupt register and 32K of 24-bit memory
-- Own assembler editor and compiler for the 20-instruction set, with direct and indexed addressing
+- Own assembler with an editor for the 20-instruction set, with direct and indexed addressing
 - Step-by-step execution of micro-operations, each one highlighted and explained in a log; adjustable speed, pause and resume
 - Interrupt cycle with a vector table; interrupts and input port values set from the Events dialog
 - Bit-level ALU with zero, overflow, carry and sign flags; execution on a worker thread, UI updates marshalled with `Control.Invoke`
