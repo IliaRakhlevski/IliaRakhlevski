@@ -19,7 +19,7 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 
 **Desktop Applications & Simulation**
 - [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) ⭐ — **C#** · B.Sc. final project (2009, revised 2026): WinForms simulator of PEMIC, a teaching von Neumann computer from Dr. Arie Pikaz's textbook: own assembler, bit-level ALU, interrupts; worker-thread execution, every micro-operation shown live
-- [Tactical AI Simulation](https://github.com/IliaRakhlevski/TacticalAISimulation) — **C++17** · AI course project (2009, rewritten 2026): Win32/GDI simulation of two AI teams with A\* path finding, line of sight and team tactics; worker-thread simulation, double-buffered drawing
+- [Tactical AI Simulation](https://github.com/IliaRakhlevski/TacticalAISimulation) ⭐ — **C++17** · AI course project (2009, rewritten 2026): Win32/GDI simulation of two AI teams with A\* path finding, line of sight and team tactics; worker-thread simulation, double-buffered drawing
 - [Tank Battle](https://github.com/IliaRakhlevski/TankBattle) — **C++17** · my DirectDraw game (2002–2003, rewritten 2026): Direct2D drawing of the original sprites, XAudio2 with generated sounds, fixed-step game loop; ten levels, enemy tanks on patrol routes, cannons; game rules covered by tests
 - [Autonomous Road Merging Simulation](https://github.com/IliaRakhlevski/Simulation-of-Autonomous-Road-Merging) — **Python** · Pygame, FSM vehicle control, crashes cut from 45% to 6%
 
@@ -82,6 +82,27 @@ Key features:
 - Six test programs; CI on GCC, Clang, GCC with sanitizers and MSVC, warnings as errors
 
 ### Desktop Applications
+
+#### 🎯 [Tactical AI Simulation](https://github.com/IliaRakhlevski/TacticalAISimulation)
+
+<a href="https://github.com/IliaRakhlevski/TacticalAISimulation"><img src="images/featured/tactical-ai-simulation.png" alt="" width="110" align="left" hspace="10"></a>
+
+A Windows desktop simulation in C++17 with Win32 and GDI: two AI teams of three units fight on a map, one defending a target and the other trying to capture it. My 2009 AI course project, rewritten in modern C++ in 2026 with an AI coding assistant; the map, rules and AI ideas are the original ones.
+
+<br clear="left">
+
+<a href="https://github.com/IliaRakhlevski/TacticalAISimulation"><img src="https://raw.githubusercontent.com/IliaRakhlevski/TacticalAISimulation/main/docs/images/overview.png" alt="Tactical AI Simulation overview" width="800"></a>
+
+▶ **[Watch the demo video](https://github.com/IliaRakhlevski/TacticalAISimulation/blob/main/docs/media/TacticalAISimulation-demo.mp4)**
+
+Key features:
+
+- A\* path finding with 8-way movement and an octile heuristic, line-of-sight checks against the map
+- Team tactics: defenders hold and rebalance the crossings into the target region; attackers spread out, dodge bullets and change route after losses
+- Simulation on a worker thread at a fixed 40 ms step; the UI thread copies the state under a `std::mutex` and draws the copy, so drawing never slows the simulation down
+- Game logic independent of the window: the test program plays 200 full games without any UI
+- Flicker-free double-buffered GDI drawing, per-monitor DPI, RAII wrappers for GDI objects
+- Ready-to-run build in GitHub Releases
 
 #### 🖥️ [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator)
 
