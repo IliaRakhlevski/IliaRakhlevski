@@ -18,7 +18,8 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 - [LRU Cache in C](https://github.com/IliaRakhlevski/LRU-Cache-in-C) — **C11** · hash table + doubly linked list with O(1) get/put, consistent on allocation failure, 50,000 random operations checked against a reference model
 
 **Desktop Applications & Simulation**
-- [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) ⭐ — **C#** · B.Sc. final project (2009, revised 2026): WinForms simulator of PEMIC, a teaching von Neumann computer from Dr. Arie Pikaz's textbook: own assembler, bit-level ALU, interrupts; worker-thread execution, every micro-operation shown live
+- [PEMIC Interactive Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator-CPP) ⭐ — **C++17** · Qt 6 simulator of PEMIC, a teaching von Neumann computer from Dr. Arie Pikaz's textbook: steps forward and back, answers why a register holds its value; portable core without dependencies in its own thread
+- [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) — **C#** · B.Sc. final project (2009, revised 2026): WinForms simulator of PEMIC, a teaching von Neumann computer from Dr. Arie Pikaz's textbook: own assembler, bit-level ALU, interrupts; worker-thread execution, every micro-operation shown live
 - [Tactical AI Simulation](https://github.com/IliaRakhlevski/TacticalAISimulation) ⭐ — **C++17** · AI course project (2009, rewritten 2026): Win32/GDI simulation of two AI teams with A\* path finding, line of sight and team tactics; worker-thread simulation, double-buffered drawing
 - [Tank Battle](https://github.com/IliaRakhlevski/TankBattle) — **C++17** · my DirectDraw game (2002–2003, rewritten 2026): Direct2D drawing of the original sprites, XAudio2 with generated sounds, fixed-step game loop; ten levels, enemy tanks on patrol routes, cannons; game rules covered by tests
 - [Autonomous Road Merging Simulation](https://github.com/IliaRakhlevski/Simulation-of-Autonomous-Road-Merging) — **Python** · Pygame, FSM vehicle control, crashes cut from 45% to 6%
@@ -46,9 +47,9 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 | Area | Technologies |
 |---|---|
 | **Languages** | Modern C++ (C++17), C, Python, C# (.NET, Windows Forms) |
-| **Software&nbsp;Design** | OOD; design patterns: State, Strategy, Observer, Composite, Factory Method, Command; dependency injection |
+| **Software&nbsp;Design** | OOD; design patterns: State, Strategy, Observer, Composite, Factory Method, Command, Memento; dependency injection |
 | **Concurrency&nbsp;&amp;&nbsp;IPC** | `std::thread` and `std::mutex`, POSIX threads, processes, mutexes, semaphores, condition variables, shared memory, pipes, signals; .NET worker threads with UI-thread marshalling (Invoke) |
-| **Windows&nbsp;Desktop** | Win32 API, GDI (double buffering, per-monitor DPI), Direct2D, DirectWrite, XAudio2, Windows Forms |
+| **Windows&nbsp;Desktop** | Win32 API, GDI (double buffering, per-monitor DPI), Direct2D, DirectWrite, XAudio2, Windows Forms, Qt 6 Widgets |
 | **Linux&nbsp;Systems** | POSIX APIs, multi-process applications, systemd |
 | **Networking&nbsp;&amp;&nbsp;Storage** | TCP/IP, UDP, BSD sockets, SQLite |
 | **Embedded&nbsp;&amp;&nbsp;Real‑Time** | ARM Cortex-M (STM32), FreeRTOS, Embedded Linux, bare-metal, HAL/CMSIS, LwIP; interrupts and DMA; UART, SPI, I²C, ADC, DAC, GPIO, PWM |
@@ -104,26 +105,28 @@ Key features:
 - Flicker-free double-buffered GDI drawing, per-monitor DPI, RAII wrappers for GDI objects
 - Ready-to-run build in GitHub Releases
 
-#### 🖥️ [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator)
+#### 🖥️ [PEMIC Interactive Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator-CPP)
 
-<a href="https://github.com/IliaRakhlevski/PEMIC-Simulator"><img src="images/featured/pemic-simulator.png" alt="" width="110" align="left" hspace="10"></a>
+<a href="https://github.com/IliaRakhlevski/PEMIC-Simulator-CPP"><img src="images/featured/pemic-simulator.png" alt="" width="110" align="left" hspace="10"></a>
 
-B.Sc. final project (2009): a Windows Forms application in C# that simulates PEMIC (Pedagogical Model of Instruction Computer), a teaching model of a von Neumann computer described in Dr. Arie Pikaz's textbook *Computer Organization and Programming* (The Open University of Israel), and shows how every instruction is fetched, decoded and executed. Reviewed and fixed in 2026.
+A desktop simulator in C++17 and Qt 6 of PEMIC (Pedagogical Model of Instruction Computer), a teaching model of a von Neumann computer described in Dr. Arie Pikaz's textbook *Computer Organization and Programming* (The Open University of Israel). It shows every value moving between the CPU, the ALU, the buses and the memory. My unfinished C++ core of 2015–2016, modernized and completed in 2026 with an AI coding assistant.
 
 <br clear="left">
 
-<a href="https://github.com/IliaRakhlevski/PEMIC-Simulator"><img src="https://raw.githubusercontent.com/IliaRakhlevski/PEMIC-Simulator/main/docs/images/overview.png" alt="PEMIC Computer Simulator overview" width="800"></a>
+<a href="https://github.com/IliaRakhlevski/PEMIC-Simulator-CPP"><img src="https://raw.githubusercontent.com/IliaRakhlevski/PEMIC-Simulator-CPP/master/docs/images/window.png" alt="The window of PEMIC Interactive Computer Simulator" width="800"></a>
 
-▶ **[Watch the demo video](https://github.com/IliaRakhlevski/PEMIC-Simulator/blob/main/docs/media/PEMIC-Simulator-demo.mp4)**
+▶ **[Watch the demo video](https://github.com/IliaRakhlevski/PEMIC-Simulator-CPP/blob/master/docs/media/PEMIC-Interactive-demo.mp4)**
 
 Key features:
 
-- The whole machine in one window: CPU registers and flags, ALU, buses, I/O ports, interrupt register and 32K of 24-bit memory
-- Own assembler with an editor for the 20-instruction set, with direct and indexed addressing
-- Step-by-step execution of micro-operations, each one highlighted and explained in a log; adjustable speed, pause and resume
-- Interrupt cycle with a vector table; interrupts and input port values set from the Events dialog
-- Bit-level ALU with zero, overflow, carry and sign flags; execution on a worker thread, UI updates marshalled with `Control.Invoke`
-- Built-in HTML Help with context help on right-click; ready-to-run build in GitHub Releases
+- Goes forward and back by a command, a clock tick or a single movement (Memento)
+- Explains why a register, a flag, a bus or a memory cell holds its value: where it came from and when
+- Portable core in standard C++17 without third-party libraries, separate from the Qt window; own assembler for the 20-instruction set
+- The simulator runs in its own thread and talks to the window through two thread-safe queues
+- Every instruction covered by tests; CI on GCC, Clang and MSVC, with address, undefined-behaviour and thread sanitizers
+- Built-in Help with pictures and ready example programs; one `.exe` without DLLs in GitHub Releases
+
+The first version is [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) (C#, Windows Forms), my B.Sc. final project of 2009.
 
 ### Linux Systems & Concurrency
 
