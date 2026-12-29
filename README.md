@@ -10,19 +10,19 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 
 ⭐ — [featured below with details](#user-content-featured-projects).
 
-**C/C++ Software Design**
-- [Sea Battle](https://github.com/IliaRakhlevski/Sea-Battle) ⭐ — **C++17** · game-rules library, Strategy and Observer design patterns, targeting strategies compared over 20,000 simulated games
-- [Vending Machine](https://github.com/IliaRakhlevski/Vending-Machine) — **C++17** · coffee vending machine as a finite-state machine (State design pattern), every state transition covered by tests
-- [Math Expression Evaluator](https://github.com/IliaRakhlevski/Math-Expression-Evaluator) — **C++17** · arithmetic expressions: conversion to Reverse Polish Notation (Shunting Yard), evaluation on a stack, an error code for every failure
-- [Custom Memory Manager in C](https://github.com/IliaRakhlevski/Custom-Memory-Manager-in-C) — **C11** · fixed-pool allocator without malloc, detects double free, invalid pointers and corrupted block headers
-- [LRU Cache in C](https://github.com/IliaRakhlevski/LRU-Cache-in-C) — **C11** · hash table + doubly linked list with O(1) get/put, consistent on allocation failure, 50,000 random operations checked against a reference model
-
 **Desktop Applications & Simulation**
 - [PEMIC Interactive Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator-CPP) ⭐ — **C++17** · Qt 6 simulator of PEMIC, a teaching von Neumann computer from Dr. Arie Pikaz's textbook: steps forward and back, answers why a register holds its value; portable core without dependencies in its own thread
 - [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) — **C#** · B.Sc. final project (2009, revised 2026): WinForms simulator of PEMIC, a teaching von Neumann computer from Dr. Arie Pikaz's textbook: own assembler, bit-level ALU, interrupts; worker-thread execution, every micro-operation shown live
 - [Tactical AI Simulation](https://github.com/IliaRakhlevski/TacticalAISimulation) ⭐ — **C++17** · AI course project (2009, rewritten 2026): Win32/GDI simulation of two AI teams with A\* path finding, line of sight and team tactics; worker-thread simulation, double-buffered drawing
 - [Tank Battle](https://github.com/IliaRakhlevski/TankBattle) — **C++17** · my DirectDraw game (2002–2003, rewritten 2026): Direct2D drawing of the original sprites, XAudio2 with generated sounds, fixed-step game loop; ten levels, enemy tanks on patrol routes, cannons; game rules covered by tests
 - [Autonomous Road Merging Simulation](https://github.com/IliaRakhlevski/Simulation-of-Autonomous-Road-Merging) — **Python** · Pygame, FSM vehicle control, crashes cut from 45% to 6%
+
+**C/C++ Design & Data Structures**
+- [Sea Battle](https://github.com/IliaRakhlevski/Sea-Battle) ⭐ — **C++17** · game-rules library, Strategy and Observer design patterns, targeting strategies compared over 20,000 simulated games
+- [Vending Machine](https://github.com/IliaRakhlevski/Vending-Machine) — **C++17** · coffee vending machine as a finite-state machine (State design pattern), every state transition covered by tests
+- [Math Expression Evaluator](https://github.com/IliaRakhlevski/Math-Expression-Evaluator) — **C++17** · arithmetic expressions: conversion to Reverse Polish Notation (Shunting Yard), evaluation on a stack, an error code for every failure
+- [Custom Memory Manager in C](https://github.com/IliaRakhlevski/Custom-Memory-Manager-in-C) — **C11** · fixed-pool allocator without malloc, detects double free, invalid pointers and corrupted block headers
+- [LRU Cache in C](https://github.com/IliaRakhlevski/LRU-Cache-in-C) — **C11** · hash table + doubly linked list with O(1) get/put, consistent on allocation failure, 50,000 random operations checked against a reference model
 
 **Embedded, Real-Time & Linux**
 - [STM32 Road Impact Detector](https://github.com/IliaRakhlevski/STM32-Road-Impact-Detector) ⭐ — **C** · FreeRTOS on STM32, IMU + GNSS: road impacts with coordinates and GNSS time (PPS sync)
@@ -62,27 +62,7 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 
 ## Featured Projects
 
-### Modern C++
-
-#### 🚢 [Sea Battle](https://github.com/IliaRakhlevski/Sea-Battle)
-
-<a href="https://github.com/IliaRakhlevski/Sea-Battle"><img src="images/featured/sea-battle.png" alt="" width="110" align="left" hspace="10"></a>
-
-Battleship in C++17 with the classic 10-ship rules (ships may not touch, a hit earns another shot), designed as a reusable game-rules library with a separate console front end.
-
-<br clear="left">
-
-<a href="https://github.com/IliaRakhlevski/Sea-Battle"><img src="https://raw.githubusercontent.com/IliaRakhlevski/Sea-Battle/master/docs/images/overview.png" alt="Sea Battle overview" width="800"></a>
-
-Key features:
-
-- Rules library with no I/O: board, fleet placement, shooting and game session are independent of the UI
-- Pluggable placement and targeting strategies (Strategy), game events for any front end (Observer), dependency injection via `std::unique_ptr`
-- Modern C++17: `std::optional`, `std::variant`, RAII, value types, `[[nodiscard]]`
-- Computer targeting strategies compared over 20,000 simulated games, with the measurement program in the repository
-- Six test programs; CI on GCC, Clang, GCC with sanitizers and MSVC, warnings as errors
-
-### Desktop Applications
+### Modern C++ & Desktop Applications
 
 #### 🖥️ [PEMIC Interactive Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator-CPP)
 
@@ -127,6 +107,24 @@ Key features:
 - Game logic independent of the window: the test program plays 200 full games without any UI
 - Flicker-free double-buffered GDI drawing, per-monitor DPI, RAII wrappers for GDI objects
 - Ready-to-run build in GitHub Releases
+
+#### 🚢 [Sea Battle](https://github.com/IliaRakhlevski/Sea-Battle)
+
+<a href="https://github.com/IliaRakhlevski/Sea-Battle"><img src="images/featured/sea-battle.png" alt="" width="110" align="left" hspace="10"></a>
+
+Battleship in C++17 with the classic 10-ship rules (ships may not touch, a hit earns another shot), designed as a reusable game-rules library with a separate console front end.
+
+<br clear="left">
+
+<a href="https://github.com/IliaRakhlevski/Sea-Battle"><img src="https://raw.githubusercontent.com/IliaRakhlevski/Sea-Battle/master/docs/images/overview.png" alt="Sea Battle overview" width="800"></a>
+
+Key features:
+
+- Rules library with no I/O: board, fleet placement, shooting and game session are independent of the UI
+- Pluggable placement and targeting strategies (Strategy), game events for any front end (Observer), dependency injection via `std::unique_ptr`
+- Modern C++17: `std::optional`, `std::variant`, RAII, value types, `[[nodiscard]]`
+- Computer targeting strategies compared over 20,000 simulated games, with the measurement program in the repository
+- Six test programs; CI on GCC, Clang, GCC with sanitizers and MSVC, warnings as errors
 
 ### Linux Systems & Concurrency
 
