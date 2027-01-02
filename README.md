@@ -74,7 +74,7 @@ A desktop simulator in C++17 and Qt 6 of PEMIC (Pedagogical Model of Instruction
 
 <a href="https://github.com/IliaRakhlevski/PEMIC-Simulator-CPP"><img src="images/featured/pemic-simulator-overview.png" alt="PEMIC Interactive Computer Simulator overview: the GUI, the channel and the core in two threads" width="800"></a>
 
-▶ **[Watch the demo video](https://github.com/IliaRakhlevski/PEMIC-Simulator-CPP/blob/master/docs/media/PEMIC-Interactive-demo.mp4)**
+▶ **[Watch the video on the project page](https://github.com/IliaRakhlevski/PEMIC-Simulator-CPP#readme)** (under 2 minutes)
 
 Key features:
 
