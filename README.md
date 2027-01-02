@@ -107,6 +107,7 @@ Key features:
 - Each tank draws its own map with a lidar and finds enemies and shells with a radar; A\* finds the way on that map
 - Training in worker threads, as fast as the processor can, while the window shows the fights
 - Simulation independent of the window: the tests play whole fights and check the trained networks without any UI
+- Ready-to-run build with the trained networks in GitHub Releases
 
 #### 🚢 [Sea Battle](https://github.com/IliaRakhlevski/Sea-Battle)
 
