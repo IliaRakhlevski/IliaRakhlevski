@@ -95,9 +95,9 @@ A Windows desktop simulation in C++17 with Win32 and GDI: two AI teams of three 
 
 <br clear="left">
 
-<a href="https://github.com/IliaRakhlevski/TacticalAISimulation"><img src="https://raw.githubusercontent.com/IliaRakhlevski/TacticalAISimulation/main/docs/images/overview.png" alt="Tactical AI Simulation overview" width="800"></a>
+<a href="https://github.com/IliaRakhlevski/TacticalAISimulation"><img src="https://raw.githubusercontent.com/IliaRakhlevski/TacticalAISimulation/main/original_project/docs/images/overview.png" alt="Tactical AI Simulation overview" width="800"></a>
 
-▶ **[Watch the demo video](https://github.com/IliaRakhlevski/TacticalAISimulation/blob/main/docs/media/TacticalAISimulation-demo.mp4)**
+▶ **[Watch the demo video](https://github.com/IliaRakhlevski/TacticalAISimulation/blob/main/original_project/docs/media/TacticalAISimulation-demo.mp4)**
 
 Key features:
 
