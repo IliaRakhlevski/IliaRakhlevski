@@ -13,7 +13,7 @@ This profile collects my recent projects in C and modern C++ (C++11/17): softwar
 **Desktop Applications & Simulation**
 - [PEMIC Interactive Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator-CPP) ⭐ — **C++17** · Qt 6 simulator of PEMIC, a teaching von Neumann computer from Dr. Arie Pikaz's textbook: steps forward and back, answers why a register holds its value; portable core without dependencies in its own thread
 - [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) — **C#** · B.Sc. final project (2009, revised 2026): WinForms simulator of PEMIC, a teaching von Neumann computer from Dr. Arie Pikaz's textbook: own assembler, bit-level ALU, interrupts; worker-thread execution, every micro-operation shown live
-- [Tank Tactics Learning](https://github.com/IliaRakhlevski/TacticalAISimulation) ⭐ — **C++17** · tanks that learn tactics by playing thousands of fights: my own neural network written from scratch, Q-learning and classical algorithms in a Win32/GDI simulation
+- [Tactical AI Simulation](https://github.com/IliaRakhlevski/TacticalAISimulation) ⭐ — **C++17** · tanks that learn tactics by playing thousands of fights: my own neural network written from scratch, Q-learning and classical algorithms in a Win32/GDI simulation
 - [Tank Battle](https://github.com/IliaRakhlevski/TankBattle) — **C++17** · my DirectDraw game (2002–2003, rewritten 2026): Direct2D drawing of the original sprites, XAudio2 with generated sounds, fixed-step game loop; ten levels, enemy tanks on patrol routes, cannons; game rules covered by tests
 - [Autonomous Road Merging Simulation](https://github.com/IliaRakhlevski/Simulation-of-Autonomous-Road-Merging) — **Python** · Pygame, FSM vehicle control, crashes cut from 45% to 6%
 
@@ -87,7 +87,7 @@ Key features:
 
 The first version is [PEMIC Computer Simulator](https://github.com/IliaRakhlevski/PEMIC-Simulator) (C#, Windows Forms), my B.Sc. final project of 2009.
 
-#### 🎯 [Tank Tactics Learning](https://github.com/IliaRakhlevski/TacticalAISimulation)
+#### 🎯 [Tactical AI Simulation](https://github.com/IliaRakhlevski/TacticalAISimulation)
 
 <a href="https://github.com/IliaRakhlevski/TacticalAISimulation"><img src="images/featured/tactical-ai-simulation.png" alt="" width="110" align="left" hspace="10"></a>
 
@@ -95,7 +95,7 @@ A Windows desktop simulation in C++17 in which tanks learn tactics: blue tanks a
 
 <br clear="left">
 
-<a href="https://github.com/IliaRakhlevski/TacticalAISimulation"><img src="images/featured/tank-tactics-learning-overview.png" alt="Tank Tactics Learning overview: the window, the training, who decides, the exact algorithms and the world" width="800"></a>
+<a href="https://github.com/IliaRakhlevski/TacticalAISimulation"><img src="images/featured/tactical-ai-simulation-overview.png" alt="Tactical AI Simulation overview: the window, the training, who decides, the exact algorithms and the world" width="800"></a>
 
 ▶ **[Watch the video on the project page](https://github.com/IliaRakhlevski/TacticalAISimulation#readme)** (77 seconds)
 
